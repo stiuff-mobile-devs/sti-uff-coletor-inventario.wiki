@@ -4,7 +4,7 @@ Catalogar o patrimônio público é fundamental para garantir a preservação, g
 * **Gerenciamento Eficiente**: Ao ter um registro detalhado de todos os bens, é possível otimizar a utilização dos recursos, identificar necessidades de manutenção e evitar perdas por extravio ou deterioração.
 * **Transparência e Combate à Corrupção**: Um catálogo público detalhado permite que a sociedade acompanhe o uso dos bens públicos, evitando desvios e garantindo que os recursos sejam utilizados para o bem comum.
 * **Planejamento Urbano e Ambiental**: O conhecimento do patrimônio público é essencial para o planejamento urbano e a proteção do meio ambiente, permitindo a identificação de áreas de preservação e a valorização do patrimônio histórico.
-* **Valorização Econômica**: Um patrimônio público bem cuidado e divulgado pode atrair turistas e investimentos, gerando renda para a comunidade.
+* **Valorização Econômica**: Um patrimônio público bem cuidado e divulgado pode atrair novos investimentos, gerando maiores oportunidades de crescimento para a comunidade.
 
 Os principais benefícios da catalogação do patrimônio público são:
 
