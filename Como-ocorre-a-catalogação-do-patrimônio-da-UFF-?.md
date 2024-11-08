@@ -29,8 +29,8 @@ A Universidade Federal Fluminense (UFF) possui um processo detalhado para catalo
 **Objetivo**: Atualizar o cadastro e verificar a existência física dos bens.
 
 ## Algumas considerações:
-Após a assinatura do agente patrimonial, o TR deverá ser devolvido para que a assinatura seja validada no SisAP (Sistema de Administração Patrimonial / apenas os agentes patrimoniais podem acessar).
-**Colagem de plaquetas**: Regra - os bens são entregues no almoxarifado central e já vêm com as plaquetas. Exceção - os bens são entregues diretamente na unidade solicitante e o agente da unidade realiza a colagem das plaquetas que serão enviados posteriormente com o TR.
+Após a assinatura do agente patrimonial, o TR deverá ser devolvido para que a assinatura seja validada no SisAP (Sistema de Administração Patrimonial / apenas os agentes patrimoniais podem acessar).<br>
+**Colagem de plaquetas**: Regra - os bens são entregues no almoxarifado central e já vêm com as plaquetas. Exceção - os bens são entregues diretamente na unidade solicitante e o agente da unidade realiza a colagem das plaquetas que serão enviados posteriormente com o TR.<br>
 **Tombamento**: Realmente os bens deverão ser tombados pela CAP, mas esse procedimento será diferenciado conforme a origem do bem
 
 ## Onde encontrar mais informações:
