@@ -30,9 +30,9 @@ A Universidade Federal Fluminense (UFF) possui um processo detalhado para catalo
 
 ## Onde encontrar mais informações:
 
-**Site da UFF**: https://patrimonio.uff.br/
-**Perguntas frequentes**: https://patrimonio.uff.br/perguntas-mais-frequentes-2/
-**Informações sobre bens móveis**: https://www.uff.br/proplan/informacoes-sobre-bens-moveis/
+**Site da UFF**: https://patrimonio.uff.br/ <br>
+**Perguntas frequentes**: https://patrimonio.uff.br/perguntas-mais-frequentes-2/ <br>
+**Informações sobre bens móveis**: https://www.uff.br/proplan/informacoes-sobre-bens-moveis/ <br>
 
 ## Em resumo:
 
